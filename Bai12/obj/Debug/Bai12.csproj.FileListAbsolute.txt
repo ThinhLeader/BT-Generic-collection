@@ -1,0 +1,11 @@
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\obj\Debug\Bai12.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\obj\Debug\Bai12.csproj.CoreCompileInputs.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\bin\Debug\Bai12.exe.config
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\bin\Debug\Bai12.exe
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\bin\Debug\Bai12.pdb
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\bin\Debug\SinhVien.dll
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\bin\Debug\SinhVien.pdb
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\bin\Debug\SinhVien.dll.config
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\obj\Debug\Bai12.csproj.Up2Date
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\obj\Debug\Bai12.exe
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai12\obj\Debug\Bai12.pdb
