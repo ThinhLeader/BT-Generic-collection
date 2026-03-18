@@ -1,0 +1,7 @@
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\obj\Debug\SinhVien.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\obj\Debug\SinhVien.csproj.CoreCompileInputs.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\bin\Debug\SinhVien.dll.config
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\bin\Debug\SinhVien.dll
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\bin\Debug\SinhVien.pdb
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\obj\Debug\SinhVien.dll
+D:\DAIHOC\Kì-2-2526\C#\Collection\SinhVien\obj\Debug\SinhVien.pdb
