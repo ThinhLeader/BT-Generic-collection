@@ -1,0 +1,2 @@
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai14\obj\Debug\Bai14.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai14\obj\Debug\Bai14.csproj.CoreCompileInputs.cache
