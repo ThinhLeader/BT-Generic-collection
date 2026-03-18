@@ -1,0 +1,21 @@
+<Solution>
+  <Project Path="../Bai10/Bai10.csproj" Id="f46a22eb-6b1e-4dec-8e13-26a1ce902fd4" />
+  <Project Path="../Bai11/Bai11.csproj" Id="b60563c2-11e8-4779-9697-8f3a0cdd8905" />
+  <Project Path="../Bai12/Bai12.csproj" Id="7f027656-82fc-4f2a-9e26-cd77a8af2863" />
+  <Project Path="../Bai13/Bai13.csproj" Id="097c95e9-21a4-418a-a2b7-157bbcb579c2" />
+  <Project Path="../Bai14/Bai14.csproj" Id="777e866d-e80b-4b6b-949f-21606c1aef11" />
+  <Project Path="../Bai15/Bai15.csproj" Id="0a923d62-fa9d-499e-a54d-c346c20e1394" />
+  <Project Path="../Bai16/Bai16.csproj" Id="c2300a0e-3c80-4dba-b0b6-3a06ea1d25a8" />
+  <Project Path="../Bai17/Bai17.csproj" Id="d8b87310-57f8-40c4-a091-27e2084353f1" />
+  <Project Path="../Bai18/Bai18.csproj" Id="db648a50-c329-4591-b770-fcb54f89a825" />
+  <Project Path="../Bai2/Bai2.csproj" Id="68c746dc-5149-47b0-bbae-e47aab47578a" />
+  <Project Path="../Bai3/Bai3.csproj" Id="f0656888-157c-4444-9164-e823544d94b9" />
+  <Project Path="../Bai4/Bai4.csproj" Id="3db228f4-5b55-40a1-9163-ff9574c18c42" />
+  <Project Path="../Bai5/Bai5.csproj" Id="91c8abb7-c473-40e5-9386-d460ead22331" />
+  <Project Path="../Bai6/Bai6.csproj" Id="86fecc43-747d-4f54-b974-df76f3b144f0" />
+  <Project Path="../Bai7/Bai7.csproj" Id="ee27f197-9f80-4da3-b704-5ab8c31a18d2" />
+  <Project Path="../Bai8/Bai8.csproj" Id="78a801d7-0664-4a35-bec6-51609db16392" />
+  <Project Path="../Bai9/Bai9.csproj" Id="1c6a25b8-2ac9-4bd7-8873-73399efa0506" />
+  <Project Path="../SinhVien/SinhVien.csproj" Id="b65b8552-51af-4194-bf87-ee297e5d131f" />
+  <Project Path="Bai1.csproj" Id="ebcf2c42-282e-41b7-ba8e-3e30db370dad" />
+</Solution>

@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DAIHOC\\K\u00EC-2-2526\\C#\\Collection\\Bai1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F027656-82FC-4F2A-9E26-CD77A8AF2863}|..\\Bai12\\Bai12.csproj|d:\\daihoc\\k\u00EC-2-2526\\c#\\collection\\bai12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB648A50-C329-4591-B770-FCB54F89A825}|..\\Bai18\\Bai18.csproj|d:\\daihoc\\k\u00EC-2-2526\\c#\\collection\\bai18\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DAIHOC\\K\u00EC-2-2526\\C#\\Collection\\Bai12\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Bai12\\Program.cs",
+              "ToolTip": "D:\\DAIHOC\\K\u00EC-2-2526\\C#\\Collection\\Bai12\\Program.cs",
+              "RelativeToolTip": "..\\Bai12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:26:31.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\DAIHOC\\K\u00EC-2-2526\\C#\\Collection\\Bai18\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Bai18\\Program.cs",
+              "ToolTip": "D:\\DAIHOC\\K\u00EC-2-2526\\C#\\Collection\\Bai18\\Program.cs",
+              "RelativeToolTip": "..\\Bai18\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T07:24:17.416Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
