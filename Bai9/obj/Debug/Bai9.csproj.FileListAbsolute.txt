@@ -1,0 +1,7 @@
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\bin\Debug\Bai9.exe.config
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\bin\Debug\Bai9.exe
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\bin\Debug\Bai9.pdb
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\obj\Debug\Bai9.csproj.AssemblyReference.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\obj\Debug\Bai9.csproj.CoreCompileInputs.cache
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\obj\Debug\Bai9.exe
+D:\DAIHOC\Kì-2-2526\C#\Collection\Bai9\obj\Debug\Bai9.pdb
